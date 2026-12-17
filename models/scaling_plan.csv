@@ -1,0 +1,10 @@
+month,headcount,roles,cloud_usd,milestone
+1,3,Founders/Eng,750,"MVP, 1 pilot"
+4,5,"+SDR, +Install/Support",950,3 pilots
+7,7,"+AE, +Eng",1200,10 customers
+10,9,"+CS, +Eng",1600,Data API v1
+12,10,+Marketing/Content,1900,20 customers
+15,12,"+ML Eng, +Sales",2400,Poland pilot
+18,14,"+CS, +Ops",3000,Break-even
+21,15,+Partnerships,3700,Series A prep
+24,16,+Support/G&A,4500,"Series A close, 105 customers"

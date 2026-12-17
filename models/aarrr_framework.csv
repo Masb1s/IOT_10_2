@@ -1,0 +1,12 @@
+stage,channel_or_metric,assumption,target_or_budget,kpi
+Acquisition,Content/SEO,"CPL $120, conv 2.5%","$2,500/mo",MQL/mo
+Acquisition,LinkedIn Ads,"CPL $180, conv 1.8%","$3,000/mo",SQL/mo
+Acquisition,Outbound SDR/AE,"20 meetings/mo, 4% close","$6,000/mo",Meetings/mo
+Acquisition,Partners/Installers,"6% close, rev share 15%","$2,000/mo",Partner deals
+Acquisition,Events,Smart City Expo,"$1,500/mo",Leads
+Acquisition,Referral,20% SaaS for 6 mo,"$1,000/mo",Referral deals
+Activation,Aha moment,80% spots + live map + rule,< 15 min / < 7 days,Activation rate >= 75%
+Retention,D1/D7/D30/D90 B2B,Admin cohort,85/75/70/65%,Cohort retention
+Retention,D1/D7/D30/D90 Driver app,Driver cohort,45/30/22/15%,Cohort retention
+Revenue,Tier upsell + transaction,"Annual -15%, volume -10-20%",ARPU $565,NRR >= 110%
+Referral,B2B partner + B2C invite,Viral coeff 0.25-0.35,1h free parking both,Referral rate

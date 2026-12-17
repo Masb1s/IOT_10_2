@@ -1,0 +1,21 @@
+category,kpi,formula,target_m24,cadence,alert
+Revenue,MRR,SUM(active_subs * monthly_price),$59.3K,Daily,<80% target
+Revenue,ARR,MRR * 12,$712K,Weekly,<80% target
+Revenue,ARPU,TotalRevenue / ActiveCustomers,$565,Monthly,<90% target
+Revenue,DataRevenueShare,DataRev / TotalRev,>=10%,Monthly,<7%
+Customer,ActiveCustomers,count(active_subs),105,Daily,<85% target
+Customer,MonthlyChurn,churned / start_active,<=2.5%,Monthly,>4% red
+Customer,NRR,(start+expansion-churn)/start,>=110%,Monthly,<95%
+Customer,NPS,survey,>=45,Quarterly,<30
+UnitEcon,CACBlended,S&M / new_customers,<=$2500,Monthly,>$3000
+UnitEcon,LTV,ARPU*GM*(1/churn),>=$16K,Quarterly,<$12K
+UnitEcon,LTV:CAC,LTV / CAC,>=5:1,Quarterly,<3:1
+UnitEcon,CACPayback,CAC / (ARPU*GM),<=8m,Monthly,>12m
+Product,DeviceUptime,online_hours/total_hours,>=99.5%,Daily,<99%
+Product,SensorFalsePositive,false_events/total_events,<=2%,Weekly,>4%
+Product,TimeToFirstValue,median setup to live map,<=15m / <=7d,Weekly,>24h
+Growth,ActivationRate,completed_setup / signups,>=75%,Weekly,<60%
+Growth,TrialToPaid,paid / trials,>=35%,Monthly,<25%
+Ops,GrossMargin,(Rev-COGS)/Rev,>=75%,Monthly,<65%
+Ops,BurnRate,monthly net cash outflow,<=$45K,Monthly,>$60K
+Ops,RuleOf40,growth% + profit margin%,>=40,Quarterly,<25
